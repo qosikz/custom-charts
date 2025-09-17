@@ -3,9 +3,10 @@ name: Release Olah
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - 'charts/olah/**'
+      - '.github/workflows/release-olah.yaml'
 jobs:
   release:
     runs-on: ubuntu-latest

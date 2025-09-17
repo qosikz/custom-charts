@@ -3,9 +3,10 @@ name: Build and Push Olah
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - 'dockerfiles/olah/Dockerfile'
+      - '.github/workflows/build-olah.yaml'
 jobs:
   build-docker:
     runs-on: ubuntu-latest
