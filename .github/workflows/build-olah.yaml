@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - 'dockerfiles/olah/Dockerfile'
-      - .github/workflows/build-olah.yaml'
+      - '.github/workflows/build-olah.yaml'
 jobs:
   build-docker:
     runs-on: ubuntu-latest
