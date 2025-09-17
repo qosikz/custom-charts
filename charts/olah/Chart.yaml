@@ -1,0 +1,7 @@
+---
+apiVersion: v2
+name: olah
+description: Helm chart for Olah Huggingface mirror
+type: application
+version: 0.1.0
+appVersion: "latest"

@@ -1,0 +1,16 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: "{{ include "olah.fullname" . }}-test-connection"
+  labels:
+    {{- include "olah.labels" . | nindent 4 }}
+  annotations:
+    "helm.sh/hook": test
+spec:
+  containers:
+    - name: wget
+      image: busybox
+      command: ['wget']
+      args: ['{{ include "olah.fullname" . }}:{{ .Values.service.port }}']
+  restartPolicy: Never
