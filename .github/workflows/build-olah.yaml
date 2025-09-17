@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - 'dockerfiles/olah/Dockerfile'
-      - '.github/workflows/build-olah.yaml'
+      - .github/workflows/build-olah.yaml'
 jobs:
   build-docker:
     runs-on: ubuntu-latest
@@ -27,6 +27,6 @@ jobs:
       - name: Build and push Docker
         uses: docker/build-push-action@v5
         with:
-          context: olah/docker
+          context: dockerfiles/olah
           push: true
           tags: ghcr.io/${{ github.repository }}/olah:${{ github.sha }},ghcr.io/${{ github.repository }}/olah:latest
